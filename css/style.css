@@ -1,0 +1,851 @@
+/* =================================
+   GENERAL STYLING
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: #252525;
+    background: #F8F7F3;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Poppins', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =================================
+   NAVIGATION BAR
+================================= */
+
+header {
+    background: #14243A;
+}
+
+.navbar {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #D9A441;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #D9A441;
+}
+
+.nav-links .nav-button {
+    background: #D9A441;
+    color: #14243A;
+    padding: 12px 23px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.nav-links .nav-button:hover {
+    background: #bd8b2e;
+    color: #14243A;
+}
+
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+    min-height: 570px;
+
+    background:
+        linear-gradient(
+            rgba(20, 36, 58, 0.78),
+            rgba(20, 36, 58, 0.78)
+        ),
+        url('../images/hero.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    padding: 70px 10%;
+}
+
+.hero-content {
+    max-width: 750px;
+    color: white;
+}
+
+.hero-subtitle {
+    color: #D9A441;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #D9A441;
+}
+
+.hero-description {
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 600px;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 18px;
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 15px 27px;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background: #D9A441;
+    color: #14243A;
+}
+
+.btn-primary:hover {
+    background: #bd8b2e;
+}
+
+.btn-secondary {
+    border: 1px solid white;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: white;
+    color: #14243A;
+}
+
+
+/* =================================
+   INTRODUCTION SECTION
+================================= */
+
+.introduction {
+    padding: 85px 12%;
+    text-align: center;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-subtitle {
+    color: #D9A441;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    color: #14243A;
+}
+
+.section-heading h2 span {
+    color: #C18C2F;
+}
+
+.intro-text {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    color: #666;
+    font-size: 15px;
+}
+
+
+/* =================================
+   FEATURED EVENTS SECTION
+================================= */
+
+.featured-events {
+    padding: 75px 8%;
+    background: white;
+}
+
+.featured-events .section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.event-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.event-card {
+    background: #F8F7F3;
+    border-radius: 7px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.event-image {
+    height: 220px;
+    overflow: hidden;
+}
+
+.event-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.event-card:hover .event-image img {
+    transform: scale(1.05);
+}
+
+.event-info {
+    padding: 25px;
+}
+
+.event-category {
+    color: #B8872C;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.event-info h3 {
+    color: #14243A;
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.event-info p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.event-info a {
+    color: #B8872C;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.event-info a:hover {
+    color: #14243A;
+}
+
+.view-events {
+    text-align: center;
+    margin-top: 45px;
+}
+
+
+/* =================================
+   CALL TO ACTION SECTION
+================================= */
+
+.cta {
+    background: #14243A;
+    padding: 75px 20px;
+    text-align: center;
+    color: white;
+}
+
+.cta h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    color: #ddd;
+    margin-bottom: 28px;
+    font-size: 15px;
+}
+
+
+/* =================================
+   FOOTER
+================================= */
+
+footer {
+    background: #0D1929;
+    padding: 40px 8%;
+    text-align: center;
+    color: white;
+}
+
+.footer-content p {
+    font-size: 13px;
+    color: #bbb;
+    margin-top: 12px;
+}
+
+.copyright {
+    margin-top: 25px !important;
+}
+
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 5%;
+        height: auto;
+        min-height: 85px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 65px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .introduction {
+        padding: 65px 7%;
+    }
+
+    .event-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .cta h2 {
+        font-size: 24px;
+    }
+
+}
+/* =================================
+   EVENTS PAGE HERO
+================================= */
+
+.events-hero {
+    min-height: 350px;
+
+    background:
+        linear-gradient(
+            rgba(20, 36, 58, 0.82),
+            rgba(20, 36, 58, 0.82)
+        ),
+        url('../images/hero.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 60px 10%;
+}
+
+.events-hero-content {
+    max-width: 800px;
+    color: white;
+}
+
+.events-hero-content > p:first-child {
+    color: #D9A441;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.events-hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.events-hero h1 span {
+    color: #D9A441;
+}
+
+.events-hero-content > p:last-child {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #eee;
+}
+
+
+/* =================================
+   EVENTS LISTING SECTION
+================================= */
+
+.events-listing {
+    padding: 80px 8%;
+    background: #F8F7F3;
+}
+
+.events-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.events-heading h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    color: #14243A;
+    margin-bottom: 12px;
+}
+
+.events-heading > p:last-child {
+    color: #777;
+    font-size: 14px;
+}
+
+
+/* EVENTS GRID */
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+
+/* EVENT CARDS */
+
+.listing-card {
+    background: white;
+    border-radius: 7px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+}
+
+.listing-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+
+/* EVENT IMAGES */
+
+.listing-image {
+    height: 220px;
+    position: relative;
+    overflow: hidden;
+}
+
+.listing-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s;
+}
+
+.listing-card:hover .listing-image img {
+    transform: scale(1.05);
+}
+
+.listing-category {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+
+    background: #D9A441;
+    color: #14243A;
+
+    padding: 7px 12px;
+    border-radius: 3px;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+/* EVENT INFORMATION */
+
+.listing-info {
+    padding: 23px;
+}
+
+.listing-info h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    color: #14243A;
+    margin-bottom: 12px;
+}
+
+.event-description {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.7;
+    min-height: 66px;
+    margin-bottom: 20px;
+}
+
+
+/* EVENT DETAILS */
+
+.event-details {
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    padding: 15px 0;
+    margin-bottom: 18px;
+}
+
+.event-details p {
+    font-size: 12px;
+    color: #666;
+    margin: 7px 0;
+}
+
+
+/* EVENT PRICE AND BOOKING BUTTON */
+
+.listing-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.event-price {
+    color: #14243A;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.listing-bottom a {
+    background: #14243A;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.listing-bottom a:hover {
+    background: #D9A441;
+    color: #14243A;
+}
+
+
+/* =================================
+   EVENTS PAGE RESPONSIVENESS
+================================= */
+
+@media (max-width: 900px) {
+
+    .events-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .events-hero h1 {
+        font-size: 30px;
+    }
+
+    .events-heading h2 {
+        font-size: 26px;
+    }
+
+    .events-listing {
+        padding: 60px 6%;
+    }
+
+}
+/* =================================
+   BOOKING PAGE HERO
+================================= */
+
+.booking-hero {
+    min-height: 300px;
+
+    background:
+        linear-gradient(
+            rgba(20, 36, 58, 0.85),
+            rgba(20, 36, 58, 0.85)
+        ),
+        url('../images/hero.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    padding: 50px 10%;
+}
+
+.booking-hero-content {
+    max-width: 750px;
+    color: white;
+}
+
+.booking-hero-content > p:first-child {
+    color: #D9A441;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.booking-hero h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.booking-hero h1 span {
+    color: #D9A441;
+}
+
+.booking-hero-content > p:last-child {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #eee;
+}
+
+
+/* =================================
+   BOOKING SECTION
+================================= */
+
+.booking-section {
+    padding: 75px 8%;
+    background: #F8F7F3;
+}
+
+.booking-container {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 45px;
+    border-radius: 8px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+}
+
+
+/* BOOKING HEADING */
+
+.booking-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.booking-heading h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+    color: #14243A;
+    margin-bottom: 10px;
+}
+
+.booking-heading > p:last-child {
+    font-size: 14px;
+    color: #777;
+}
+
+
+/* =================================
+   FORM STYLING
+================================= */
+
+.booking-form {
+    width: 100%;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 23px;
+}
+
+.form-group label {
+    color: #14243A;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #fff;
+    color: #333;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #D9A441;
+    box-shadow: 0 0 0 3px rgba(217, 164, 65, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-group small {
+    font-size: 11px;
+    color: #888;
+    margin-top: 7px;
+}
+
+
+/* =================================
+   SUBMIT BUTTON
+================================= */
+
+.booking-submit {
+    width: 100%;
+    padding: 16px;
+    background: #14243A;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.booking-submit:hover {
+    background: #D9A441;
+    color: #14243A;
+}
+
+.form-note {
+    text-align: center;
+    color: #888;
+    font-size: 11px;
+    margin-top: 18px;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   BOOKING RESPONSIVENESS
+================================= */
+
+@media (max-width: 768px) {
+
+    .booking-hero h1 {
+        font-size: 32px;
+    }
+
+    .booking-section {
+        padding: 50px 5%;
+    }
+
+    .booking-container {
+        padding: 30px 22px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+}
