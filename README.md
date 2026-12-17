@@ -27,7 +27,7 @@ The system processes booking submissions and stores the information in a MySQL d
 ## How to Access
 The website is hosted online and can be accessed through the live link provided below.
 
-**Live Website:** conveneke.free.nf
+**Live Website:** [conveneke.free.nf](https://conveneke.free.nf/)
 ## Running the Project Locally
 1. Install XAMPP.
 2. Copy the project folder into the `htdocs` directory.
